@@ -63,6 +63,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get termsOfService => 'Terms of Service';
 
   @override
+  String get moreApps => 'More apps by this developer';
+
+  @override
   String get rateApp => 'Rate this app';
 
   @override

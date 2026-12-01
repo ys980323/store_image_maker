@@ -197,6 +197,12 @@ abstract class AppLocalizations {
   /// **'Terms of Service'**
   String get termsOfService;
 
+  /// No description provided for @moreApps.
+  ///
+  /// In en, this message translates to:
+  /// **'More apps by this developer'**
+  String get moreApps;
+
   /// No description provided for @rateApp.
   ///
   /// In en, this message translates to:

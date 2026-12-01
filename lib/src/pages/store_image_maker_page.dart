@@ -21,7 +21,7 @@ import '../services/admob_app_open_ad.dart';
 import '../services/preset_repository.dart';
 import '../widgets/admob_bottom_banner.dart';
 
-enum _AppMenuAction { privacyPolicy, termsOfService, review }
+enum _AppMenuAction { privacyPolicy, termsOfService, moreApps, review }
 
 class StoreImageMakerPage extends StatefulWidget {
   const StoreImageMakerPage({super.key});
@@ -504,6 +504,9 @@ class _StoreImageMakerPageState extends State<StoreImageMakerPage> {
       _AppMenuAction.termsOfService => Uri.parse(
         'https://homepage-5021a.web.app/terms-of-service.html',
       ),
+      _AppMenuAction.moreApps => Uri.parse(
+        'https://apps.apple.com/jp/developer/yusuke-suzuki/id1794992188',
+      ),
       _AppMenuAction.review => throw StateError('unreachable'),
     };
     final launched = await launchUrl(uri, mode: LaunchMode.externalApplication);
@@ -573,6 +576,10 @@ class _StoreImageMakerPageState extends State<StoreImageMakerPage> {
               PopupMenuItem(
                 value: _AppMenuAction.termsOfService,
                 child: Text(_l10n.termsOfService),
+              ),
+              PopupMenuItem(
+                value: _AppMenuAction.moreApps,
+                child: Text(_l10n.moreApps),
               ),
               PopupMenuItem(
                 value: _AppMenuAction.review,

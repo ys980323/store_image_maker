@@ -60,6 +60,9 @@ class AppLocalizationsJa extends AppLocalizations {
   String get termsOfService => '利用規約';
 
   @override
+  String get moreApps => '作者の他のアプリ';
+
+  @override
   String get rateApp => 'アプリを評価する';
 
   @override
