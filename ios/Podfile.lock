@@ -34,12 +34,15 @@ PODS:
     - DKImagePickerController/PhotoGallery
     - Flutter
   - Flutter (1.0.0)
-  - Google-Mobile-Ads-SDK (12.14.0):
+  - Google-Mobile-Ads-SDK (13.13.0):
     - GoogleUserMessagingPlatform (>= 1.1)
-  - google_mobile_ads (7.0.0):
+  - google_mobile_ads (9.2.0):
     - Flutter
-    - Google-Mobile-Ads-SDK (~> 12.14.0)
+    - Google-Mobile-Ads-SDK (~> 13.11)
     - webview_flutter_wkwebview
+  - GoogleMobileAdsMediationVungle (7.8.0.0):
+    - Google-Mobile-Ads-SDK (~> 13.3)
+    - VungleAds (= 7.8.0)
   - GoogleUserMessagingPlatform (3.1.0)
   - in_app_review (2.0.0):
     - Flutter
@@ -55,6 +58,7 @@ PODS:
   - SwiftyGif (5.4.5)
   - url_launcher_ios (0.0.1):
     - Flutter
+  - VungleAds (7.8.0)
   - webview_flutter_wkwebview (0.0.1):
     - Flutter
     - FlutterMacOS
@@ -63,6 +67,7 @@ DEPENDENCIES:
   - file_picker (from `.symlinks/plugins/file_picker/ios`)
   - Flutter (from `Flutter`)
   - google_mobile_ads (from `.symlinks/plugins/google_mobile_ads/ios`)
+  - GoogleMobileAdsMediationVungle (= 7.8.0.0)
   - in_app_review (from `.symlinks/plugins/in_app_review/ios`)
   - path_provider_foundation (from `.symlinks/plugins/path_provider_foundation/darwin`)
   - shared_preferences_foundation (from `.symlinks/plugins/shared_preferences_foundation/darwin`)
@@ -74,9 +79,11 @@ SPEC REPOS:
     - DKImagePickerController
     - DKPhotoGallery
     - Google-Mobile-Ads-SDK
+    - GoogleMobileAdsMediationVungle
     - GoogleUserMessagingPlatform
     - SDWebImage
     - SwiftyGif
+    - VungleAds
 
 EXTERNAL SOURCES:
   file_picker:
@@ -101,8 +108,9 @@ SPEC CHECKSUMS:
   DKPhotoGallery: b3834fecb755ee09a593d7c9e389d8b5d6deed60
   file_picker: a0560bc09d61de87f12d246fc47d2119e6ef37be
   Flutter: 71a624a5bc0c04062bf19101d501e466baf2fb47
-  Google-Mobile-Ads-SDK: 4534fd2dfcd3f705c5485a6633c5188d03d4eed2
-  google_mobile_ads: df3008bafbe1f2ad6862f87334e560d2f047f902
+  Google-Mobile-Ads-SDK: 868e0a62cf09e990ce7ac0a593072857a1ba83a3
+  google_mobile_ads: 2d3c1fe797954fe6a4103b74eff2375c08eab20e
+  GoogleMobileAdsMediationVungle: cd14acdd9109dec7e10b3728f8ef68ce09afa419
   GoogleUserMessagingPlatform: befe603da6501006420c206222acd449bba45a9c
   in_app_review: 7dd1ea365263f834b8464673f9df72c80c17c937
   path_provider_foundation: bb55f6dbba17d0dccd6737fe6f7f34fbd0376880
@@ -110,8 +118,9 @@ SPEC CHECKSUMS:
   shared_preferences_foundation: 7036424c3d8ec98dfe75ff1667cb0cd531ec82bb
   SwiftyGif: 706c60cf65fa2bc5ee0313beece843c8eb8194d4
   url_launcher_ios: 7a95fa5b60cc718a708b8f2966718e93db0cef1b
+  VungleAds: ae45e67efc4930498b5ce0f6bd635a33fb5ff397
   webview_flutter_wkwebview: 8ebf4fded22593026f7dbff1fbff31ea98573c8d
 
-PODFILE CHECKSUM: a031a8a7aecff7f6ddcc8e86a76f92f7b1b9c0fa
+PODFILE CHECKSUM: 7ff8a9a402221edee9280f5e3199870d8c4c065b
 
 COCOAPODS: 1.17.0
