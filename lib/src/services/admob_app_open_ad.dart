@@ -1,3 +1,5 @@
+import 'dart:math';
+
 import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
@@ -6,6 +8,8 @@ class AdMobAppOpenAd with WidgetsBindingObserver {
   static const Duration _startupShowWindow = Duration(seconds: 12);
   static const String _releaseAdUnitId =
       'ca-app-pub-8980159252766093/8691977453';
+  static const String _releaseIosLiftoffAdUnitId =
+      'ca-app-pub-8980159252766093/3902001693';
   static const String _androidTestAdUnitId =
       'ca-app-pub-3940256099942544/9257395921';
   static const String _iosTestAdUnitId =
@@ -33,7 +37,12 @@ class AdMobAppOpenAd with WidgetsBindingObserver {
       case TargetPlatform.android:
         return kReleaseMode ? _releaseAdUnitId : _androidTestAdUnitId;
       case TargetPlatform.iOS:
-        return kReleaseMode ? _releaseAdUnitId : _iosTestAdUnitId;
+        if (kReleaseMode) {
+          return Random().nextDouble() < 0.2
+              ? _releaseIosLiftoffAdUnitId
+              : _releaseAdUnitId;
+        }
+        return _iosTestAdUnitId;
       case TargetPlatform.fuchsia:
       case TargetPlatform.linux:
       case TargetPlatform.macOS:
